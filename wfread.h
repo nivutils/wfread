@@ -1,4 +1,4 @@
-// https://github.com/nivutils/wfread/blob/main/wfread.h
+/* https://github.com/nivutils/wfread/blob/main/wfread.h */
 
 #pragma once
 
